@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A melhor comida japonesa</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/estiloContato.css">
+    <link rel="shortcut icon" href="IMAGENS/favicon.ico" type="image/x-icon"> 
+    
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="boxLogo menu-fixo">
+           <img src="IMAGENS/logo.png"  class="tamanhoLogo"  alt="LOGO DA EMPRESA"> 
+        
+    </div>
+
+    <div class="boxMenu menu-fixo">
+      <nav>
+        <ul>
+          <li> <a href="index.html"> Home </a>   </li>
+          <li> <a href="cardapio.html"> Cardápio </a>   </li>
+          <li> <a href="quemsomos.html" > O Yūgen </a>   </li>
+          <li> <a href="contato.html"  class="botaoColorido"> Contato </a>   </li>
+        </ul>
+      </nav>
+
+    </div>
+
+  
+
+<div class="boxFormulario">
+  
+ <div class="formulario"> 
+ 
+          <form method="post" id="FContato" action="mailto:empresaX@gmail.com">
+        <!-- METODO POST - para guardar conteudo
+             METODO GET -  para pesquisa 
+             action para enviar para o email com outlook
+             -->
+             
+          <h1>Faça sua reserva</h1>   
+    
+         <p> 
+                <label for="cNome"> Nome: </label> <br>
+                <!-- label rótulo que virá antes da caixa 
+                for para posicionar na caixa
+                br - break - quebra de linha -->
+                <input type="text" name="tNome" id="cNome" size="40" maxlength="30" autofocus required />
+                <!-- input - caixa para digitar | type = do tipo texto
+                size - tamanho da caixa
+                maxlength - quantidade permitida de caracteres
+                autofocus - cursor dentro da caixa
+                required - preenchimento obrigatório -->
+                
+        </p> 
+
+
+        <p>
+            <label for="cRua">Endereço:</label><br>
+            <input type="text" name="tRua" id="cRua" size="40" maxlength="50"  placeholder="Rua, Av, Trav,..." required />
+         </p>
+        <!-- placeholder - texto inicial dentro da caixa -->
+
+
+         
+         <p>
+             <label for="cTel">Telefone:</label><br>
+             <input type="tel" name="tMail" id="cTel" size="40" maxlength="30"  required />
+         </p>
+        
+         
+         <p>
+             <label for="cMail">E-mail:</label><br>
+             <input type="email" name="tMail" id="cMail" size="40" maxlength="30"  required />
+         </p>        <!-- type email permite que vc digite um email válido-->
+
+           <p>
+             <label for="cReserva">Faça sua reserva:</label><br>
+             <input type="date" name="tReserva" id="cReserva" size="40" maxlength="30"  required />
+         </p>        <!-- type email permite que vc digite um email válido-->
+    
+    
+        <p>
+        <label for="cMsg">Mensagem:</label><br>
+        <textarea name="tMsg" id="cMsg" cols="40" rows="3" placeholder="Deixe aqui sua mensagem">
+        </textarea>  <!--textarea é uma caixa que vc pode deixar com mais linhas e colunas para o usuário digitar mais texto-->
+        </p>
+    
+    <!-- botoes de enviar e apagar -->
+ 
+    <input type="submit" name="Enviar" class="botoes">
+     
+ </form> 
+</div>
+
+
+</div>
+
+
+
+<div class="boxRedesSociais">
+
+  <a href="#" target="_blank">       
+    <img src="IMAGENS/Facebook.png" class="tamanhoIcone" alt="">
+  </a>
+
+  <a href="#" target="_blank">  
+    <img src="Imagens/Instagram.png" class="tamanhoIcone" alt="">
+  </a>
+
+
+  <a href="https://api.whatsapp.com/send?phone=5511012345678" target="_blank">
+    <img src="IMAGENS/WhatsApp.png" alt="whatsapp" title="Abrir no WhatsApp"  class="tamanhoIcone">
+</a>
+
+
+</div>
+
+
+  <div class="boxRodape"> 
+  Todos Direitos Reservados - 2025 
+  </div>
+
+
+</div>
+
+
+
+
+
+  
+    
+</body>
+</html>

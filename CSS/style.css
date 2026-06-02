@@ -1,0 +1,649 @@
+.wrapper { /*CAIXA PRINCIPAL que receberá as caixas (BOX)*/
+  margin:auto; /*centralizar*/
+  display: flex; /*para transformar em blocos (FLEXIVEL)*/
+  flex-direction:row; /*DIREÇÃO DAS CAIXAS temos tambem em coluna -> column */
+  flex-wrap: wrap;  /*qdo utilizamos blocos eles ficam um do lado do outro mesmo q tenha tamanho total da tela, entao para resolver isso utilizamos o flex-wrap:wrap */
+  justify-content:center;/*alinhando os blocos na horizontal dentro do principal*/
+  align-items:center; /*alinhando os blocos na vertical */
+  width: 100%; /*Largura do principal*/
+  height: auto;
+  background-color: #000000;
+  padding: 0px; /*espaço entre as caixas e o principal*/
+  box-shadow: 0px 5px 15px #000000; 
+  /*deslocamento lateral/deslocamento vertical/espalhamento da sombra/ cor */
+  
+}
+
+/*MENU FIXO*/
+
+ .menu-fixo {
+            
+          
+            position: sticky;
+            /*sticky faz com que um elemento fique fixo em uma posição na tela enquanto você rola a página*/
+            top: 0px; /*para ele ficar no topo*/
+
+            z-index: 1000; /*empilhamento. COloquei um número alto para garantir que ficará acima de todos*/
+            text-align: center;
+            padding: 10px 0; /*margens em cima e embaixo de 10px e zero nas laterais*/
+        }
+
+	   .menu-fixo nav a {
+            margin: 0 15px; /*margens em cima e embaixo de 0px e 15 nas laterais*/
+            text-decoration: none;
+            color: #ffffff;
+           
+           
+        }
+
+
+body{
+  background-color: #000000;
+}
+
+.boxLogo{ /*CAIXA QUE ESTÁ A LOGO*/
+    width: 5%;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.5); /*opacidade 0.5*/
+    
+}
+
+.tamanhoLogo{ /*TAMANHO DA LOGO*/
+  width: 100%;
+  height: 90%;
+}
+
+.boxMenu{
+    width: 95%;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.5); /*transparencia na div opacidade 0.5*/
+   
+   
+}
+
+.boxEspacoBranco{ /*para ter um espaço entre o menu e o banner rotativo*/
+ 
+  height: 10px;
+}
+
+.boxBannerRotativo{
+
+          width: 100%;
+          height: 400px;
+          background-image: url('../IMAGENS/banner1.png'); /* imagem inicial */
+          background-size: cover; /*ajusta o tamanho da imagem de fundo para garantir que ela cubra completamente o elemento, mesmo que isso signifique cortar partes da imagem*/
+          background-position: center;
+          transition: background-image 0.5s ease-in-out;
+                
+         /*formatando o texto sobre o banner */
+        font-size: 2.8em;
+        color: rgb(255, 248, 248);  
+        padding-top: 250px; 
+        padding-right: 100px;          
+        text-align: right;        /* Centralizar texto */
+        font-family:Eras ITC, Verdana, Geneva, Tahoma, sans-serif;
+        
+          
+          
+        }
+
+        .boxBannerRotativo:hover {
+          background-image: url('../IMAGENS/banner2.png'); /* imagem ao passar o mouse */
+          
+        
+
+        }
+
+
+.boxPratos{
+  width:25%;
+  height: 600px;
+  background-color: #363535;
+  margin: 2%; /*Espaço entre as caixas*/
+  padding: 1%; /*espaço entre o conteudo e as bordas*/
+
+  /*border-radius: top-left top-right bottom-right bottom-left;*/
+  border-radius: 0 100px 0 100px;
+ 
+  text-align: center;
+  font-family:Merriweather Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1.0em;
+  letter-spacing: 0.09em; /*espaçamento entre letras*/
+  line-height: 1.6; /*espaçamento entre linhas*/
+  color: rgb(175, 186, 186);
+}
+
+.tamanhoImgCard{ /*classe para imagem dentro do card*/
+  width: 100%;
+  height: auto;
+  border-radius: 80px;
+}
+
+h1{
+  font-family:Merriweather Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1.5em;
+  color: rgb(255, 255, 255);
+  letter-spacing: 0.39em;
+}
+
+.boxBannerEstatico{
+width: 100%;
+height:400px;
+margin-bottom: 50px;
+}
+
+.tamanhoImgEstatico{
+  width: 100%;
+  height:400px ;
+}
+
+.boxRedesSociais{
+width: 100%;
+height: 100px;
+background-color: #282828;
+text-align: center;
+padding-top: 1%;
+
+}
+
+li{
+  list-style: none;
+}
+
+
+
+.boxRodape{
+  width: 100%;
+  height: 50px;
+  background-color: #000000;
+  font-family:Merriweather Verdana, Geneva, Tahoma, sans-serif;
+  text-align: center;
+  color: aliceblue;
+  padding-top: 2%;
+}
+
+/*NAVEGAÇÃO*/
+
+nav{
+	max-width: 100%;
+	height:50px;
+ 
+}
+
+nav ul{
+	list-style: none;
+	margin:0px;
+	padding:0px;
+	text-align:center;
+}
+
+nav ul li{
+	display: inline-block;	/*blocos na mesma linha*/
+	margin-right:10px; /*distância entre os botoes*/
+  font-family:Merriweather Verdana, Geneva, Tahoma, sans-serif;
+  letter-spacing: 0.08em;
+  font-size: 1.1em;
+  
+}
+
+nav ul li a{
+	padding: 10px;
+	text-decoration: none; /*retirar a linha abaixo dos links normais*/
+	display: block;
+	text-align: center;
+  /*background-color: #ffffff; cor do botao sem clicar. Aqui está da mesma cor do nav por isso não está aparecendo*/
+  color: rgb(255, 255, 255);
+}
+
+nav ul li a:hover {
+	background-color: rgb(234, 164, 14); /*cor quando passar o mouse*/
+	transition: all .5s; 
+  border-radius: 0 20px 0 20px;
+	
+  color: rgb(66, 11, 11);;
+}
+
+/*quando eu estiver na pagina o botao ficará colorido*/
+
+.botaoColorido{
+  background-color: rgb(234, 164, 14);
+  border-radius: 0 20px 0 20px;
+  color: rgb(66, 11, 11);
+
+}
+
+
+
+
+/* CSS DO CARDAPIO e QUEM SOMOS */
+
+.boxCardCardapio{
+  display: flex;
+  flex-direction:row; 
+  flex-wrap: wrap; 
+  justify-content:center; /*alinhamento na horizontal*/
+  align-items:center; /*alinhando os blocos na vertical */
+  width:20%;
+  height: 300px;
+  background-color: #252424;
+  margin: 5%; /*Espaço entre as caixas*/
+  padding: 1%; /*espaço entre o conteudo e as bordas*/
+  border-radius: 10px; /*borda arredondada*/
+  text-align: center;
+  font-family:Merriweather Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1.1em;
+  letter-spacing: 0.08em;
+  line-height: 1.6;
+  color: rgb(175, 186, 186);
+  font-size: 1em;
+  /* border-style: groove; /*estilo da borda 
+ border-color: rgb(157, 125, 86); cor da borda*/
+}
+
+
+
+
+/* CRIEI DUAS CAIXAS (DIREITA E ESQUERDA) PARA COLOCAR EM UMA A FOTO DO RESTAURANTE E EM OUTRA VARIAS FOTOS  */
+
+.boxLadoEsquerdo{
+  width: 20%;
+  height: auto;
+  padding: 1%;
+  text-align: center;
+  border-radius:5px; /*arredondado*/
+  border-style: groove; /*estilo da borda */
+  border-color: rgb(53, 41, 41); /*cor da borda*/
+  background-color: rgb(0, 0, 0);
+}
+
+
+.tamanhoImgCardapio{ /*tamanho da imagem que está dentro do box do lado esquerdo*/
+  width: 100%;
+  height:auto;
+}
+
+
+
+.boxLadoDireito{  /* propriedade do pai pq ele tem filhos agora */
+
+  display: flex;
+  flex-direction:row; 
+  flex-wrap: wrap; 
+  justify-content:center; /*alinhamento na horizontal*/
+  align-items:center; /*alinhando os blocos na vertical */
+  width: 50%;
+  height: auto;
+  background-color: rgb(0, 0, 0);
+
+}
+
+.boxCardQuem{ /*cards do quem somos*/
+
+  display: flex;
+  flex-direction:row; 
+  flex-wrap: wrap; 
+  justify-content:center; /*alinhamento na horizontal*/
+  align-items:center; /*alinhando os blocos na vertical */
+  width:20%;
+  height: 150px;
+  margin: 2%; /*Espaço entre as caixas*/
+  padding: 1%; /*espaço entre o conteudo e as bordas*/
+  border-radius: 10px; /*borda arredondada*/
+  text-align: center;
+  font-family:Merriweather Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: azure;
+  font-size: 1em;
+  
+   
+}
+
+
+/* TAMANHO DAS FOTOS DO RESTAURANTE */
+
+.tamanhoFotosRestaurante{
+  width: 100%;
+  height: 250px;
+  border-radius: 20px;
+
+}
+
+
+/* animação nos cards */
+
+.zoom {
+  transition: transform 0.3s ease;  /* Suaviza o efeito */
+}
+
+.zoom:hover {
+  transform: scale(1.2); /* Aumenta 20% */
+ 
+}
+
+
+
+
+
+/* tamanho do ícone das redes sociais */
+
+.tamanhoIcone{
+  width: 3%;
+  height: auto;
+  padding: 1%;
+}
+
+/* retirando traço do link das imagens das redes */
+
+a  {
+  text-decoration: none;
+}
+
+
+
+/* BREAKPOINTS - TAMANHO DA TELA EM DIFERENTES DISPOSITIVOS*/
+
+ @media screen and (min-width : 376px) {
+  .boxPratos {
+  width:50%;
+  height:auto;
+  margin: 2%; 
+  padding: 50px;
+   /*posso alterar qualquer propriedade aqui - fonte, tamanha, fundo...*/
+}
+
+
+  .boxCardCardapio {
+  width:50%;
+    height:auto;
+    margin: 2%; 
+  
+ 
+}
+
+  .boxCardQuem{
+    width:50%;
+    height:auto;
+    margin: 2%; 
+  
+
+}
+
+  .boxLadoEsquerdo{
+    width:50%;
+    height:auto;
+    margin: 2%; 
+    
+
+  }
+
+
+.boxLadoDireito{
+  width:50%;
+  height:auto;
+  margin: 2%; 
+  
+
+}
+
+
+
+nav ul li{
+	display: inline-block;	/*blocos na mesma linha*/
+	margin-right:10px; /*distância entre os botoes*/
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1.6vw;
+  
+}
+
+.boxLogo{
+  width: 30%; 
+  height: auto;
+  text-align: center;
+  background-color: black;
+
+}
+
+.tamanhoLogo{
+  width: 50%;
+  height: auto;
+}
+
+.boxBannerEstatico{
+  width: 100%;
+  height: auto;
+}
+
+.tamanhoImgEstatico{
+  width: 100%;
+  height: auto;
+
+}
+
+ }
+
+
+
+
+@media screen and (min-width : 576px) {
+ .boxPratos {
+    width: 50%;
+    height: auto;
+    margin: 1%;
+   
+   }
+
+
+   .boxLadoEsquerdo{
+  width:50%;
+  height:auto;
+  margin: 2%; 
+  
+
+}
+
+
+.boxLadoDireito{
+  width:50%;
+  height:auto;
+  margin: 2%; 
+  
+
+}
+
+  nav ul li{
+	display: inline-block;	/*blocos na mesma linha*/
+	margin-right:10px; /*distância entre os botoes*/
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1em;
+  
+}
+
+
+.boxLogo{
+  width:30%;
+  height: auto;
+  text-align: center;
+  background-color: black;
+
+}
+
+.tamanhoLogo{
+  width: 50%;
+  height: auto;
+}
+
+.tamanhoImgEstatico{
+  width: 100%;
+  height: auto;
+
+}
+
+.boxBannerEstatico{
+  width: 100%;
+  height: auto;
+}
+
+}
+
+@media screen and (min-width : 768px) {
+ .boxPratos {
+    width: 20%;
+    margin-right: 5%;
+    padding: 1%;
+    
+   }
+
+
+   nav ul li{
+	display: inline-block;	/*blocos na mesma linha*/
+	margin-right:10px; /*distância entre os botoes*/
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1em;
+  
+}
+
+.boxLogo{
+  width: 30%;
+  height: auto;
+  text-align: center;
+  background-color: black;
+
+}
+
+.tamanhoLogo{
+  width: 50%;
+  height: auto;
+}
+
+.tamanhoImgEstatico{
+  width: 100%;
+  height: auto;
+
+}
+
+.boxBannerEstatico{
+  width: 100%;
+  height: auto;
+}
+
+}
+
+
+
+/* TELAS MAIORES - PC */
+
+@media screen and (min-width : 992px) {
+ .boxPratos {
+    width: 25%;
+    margin-right: 1%;
+    padding: 1%;
+    
+    
+  }
+
+.boxLogo{
+  width: 4%;
+  height: auto;
+  text-align: center;
+  background-color: black;
+  padding-left: 1%;
+
+}
+
+.tamanhoLogo{/*classe da logo que está dentro da caixa acima*/
+  width: 100%;
+  height: auto;
+}
+
+.boxBannerEstatico{
+  width: 100%;
+  height: auto;
+}
+
+.boxCardCardapio{
+  width: 20%;
+}
+
+.boxLadoEsquerdo{
+  width:40%;
+  
+
+}
+
+.boxLadoDireito{
+  width: 40%;
+  
+}
+.boxCardQuem{
+  width: 25%;
+}
+
+
+
+
+
+
+}
+
+
+@media screen and (min-width : 1200px) {
+  .boxPratos {
+    width: 20%;
+    margin-right: 2%;
+    padding: 2%;
+    background-color: #2c3030;
+  }
+
+  .boxLogo{
+  width: 4%;
+  height: 50px;
+  padding-left: 1%;
+  background-color: rgba(0, 0, 0, 0.5); /*opacidade 0.5*/
+
+
+}
+
+
+.boxCardCardapio {
+ width:20%;
+  height:auto;
+  margin: 1%; 
+  
+ 
+}
+
+.boxCardQuem{
+  width:25%;
+  height:auto;
+  margin: 2%; 
+  
+
+}
+
+.tamanhoLogo{
+  width: 100%;
+  height: auto;
+}
+
+.boxLadoEsquerdo{
+  width:40%;
+  height:auto;
+  margin: 1%; 
+  
+
+}
+
+
+.boxLadoDireito{
+  width:40%;
+  height:auto;
+  margin: 1%; 
+  
+
+}
+
+
+
+}
+

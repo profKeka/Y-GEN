@@ -1,0 +1,83 @@
+@charset "UTF-8";
+
+form{
+	width:50%;/*largura do formulário*/
+	margin:auto; /*para ficar no centro*/
+	font-family:'Century Gothic', 'Arial Narrow', Arial, sans-serif;
+	margin: auto;
+	background-color: #61615f;
+	border-radius: 30px;
+	padding: 10px 0px 10px 50px;
+
+}
+::placeholder{
+	color: rgb(0, 0, 0);
+}
+.boxFormulario{
+	width: 100%;
+	margin-bottom: 2%;
+	
+}
+
+
+label{
+	color: rgb(0, 0, 0);
+}
+
+
+
+input, textarea{ /*fundo da caixa de preenchimento de dados*/
+	font-family:verdana, sans-serif;
+	font-weight:normal;
+	font-size:1em;
+	background-color: #545450;
+	font-family:'Century Gothic', 'Arial Narrow', Arial, sans-serif;
+	width: 80%;
+	padding: 5px;
+	border-radius: 5px;
+
+}
+input:hover, textarea:hover{ /*quando passar o mouse na caixa de texto mudará de cor */
+	background-color:#5b575a;
+	
+	
+}
+
+legend{ /*formatação das legendas*/
+	color:#ffffff;
+	/*font-weight:bold; negrito*/
+	font-size:1.5em;
+	font-family:verdana, sans-serif;
+	
+}
+
+fieldset{ /*vamos colocar borda nos assuntos*/
+	width: 100%;
+	margin:10px;
+	border-radius: 10px;
+	border-color:#161615;
+	text-align: center;
+	
+}
+
+
+
+.botoes{
+	width: 15%;
+	text-align:center;
+	padding-bottom: 50px;
+	margin: auto;
+	padding:10px 15px 10px 15px; 
+	border-radius:10px;
+	border-color: #ffffff;
+	background-color: rgb(164, 164, 163);
+  
+	
+	
+}
+
+
+
+
+
+
